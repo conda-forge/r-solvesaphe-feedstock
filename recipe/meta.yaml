@@ -3,7 +3,7 @@
 
 package:
   name: r-solvesaphe
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 589dfaa8faa8fec5a8310fc28e7186e6f89060dbf4dda117c5cabf091d5f43af
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
